@@ -48,7 +48,7 @@ Tested on Windows (PowerShell and Git Bash).
 | `wargame_findings` | The compressed candidates of a run. | No |
 | `wargame_export` | Report (`md`) or candidates (`json`) of a run. | No |
 | `wargame_replay` | Re-runs a session by its `random_seed` and compares hashes. | No |
-| `wargame_browser_sweep` | Sweeps a website from its URL (no spec, no models): read-only checks for the most common UI bugs, two-run confirmed candidates and a full coverage list. Write requests (POST, PUT, DELETE and so on) are blocked, but pages and data are read with GET and searches are sent: a site that changes data on a GET cannot be told apart, so sweep a test environment. | No (drives a browser for minutes) |
+| `wargame_browser_sweep` | Sweeps a website from its URL (no spec, no models): checks for the most common UI bugs, two-run confirmed candidates and a full coverage list. Forms are filled with made-up data and what they send, to the site or to any other, is stopped in the browser; pages and data are read with GET and searches are sent: a site that changes data on a GET cannot be told apart, so sweep a test environment. | No (drives a browser for minutes) |
 
 ## Try it
 

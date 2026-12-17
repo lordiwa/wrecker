@@ -154,7 +154,7 @@ is missing now as resolved.
 
 Your final message is exactly one JSON object, no prose and no code fence:
 
-{"engine":"wrecker","version":"0.3.0","mode":"short","random_seed":7,
+{"engine":"wrecker","version":"0.4.0","mode":"short","random_seed":7,
  "specs":[{"uc":"UC-1","spec_path":"design/wargame/UC-1.short.md","spec_version":"UC-1-v1",
    "spec_sha256":"<64 hex>","reused":false,"session_id":"S-UC-1-7-r1","coverage":{...},
    "paths_attacked":[...],"not_running":[...],"finished":true,"stop_reason":"saturation","resumes":1,
